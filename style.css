@@ -4,4 +4,6 @@
 
 body{
     background-color: aliceblue;
+    font: optional;
+    font-family: 'Times New Roman', Times, serif;
 }
